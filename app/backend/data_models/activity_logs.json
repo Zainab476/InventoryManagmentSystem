@@ -1,0 +1,31 @@
+{
+    "title": "activity_logs",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "User ID who performed the action"
+        },
+        "product_id": {
+            "type": "integer",
+            "description": "Related product ID"
+        },
+        "action": {
+            "type": "string",
+            "description": "Action type: created, updated, deleted, stock_adjusted"
+        },
+        "details": {
+            "type": "string",
+            "description": "Additional details about the action"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "action"
+    ]
+}

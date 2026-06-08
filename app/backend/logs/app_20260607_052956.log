@@ -1,0 +1,360 @@
+2026-06-07 05:29:56,676 - main - INFO - === Logging system initialized ===
+2026-06-07 05:29:56,676 - main - INFO - Log file: logs/app_20260607_052956.log
+2026-06-07 05:29:56,676 - main - INFO - Log level: INFO
+2026-06-07 05:29:56,676 - main - INFO - Timestamp: 20260607_052956
+2026-06-07 05:29:56,775 - main - INFO - Included router: routers.activity_logs.router
+2026-06-07 05:29:57,524 - main - INFO - Included router: routers.aihub.router
+2026-06-07 05:29:57,538 - main - INFO - Included router: routers.auth.router
+2026-06-07 05:29:57,540 - main - INFO - Included router: routers.health.router
+2026-06-07 05:29:57,575 - main - INFO - Included router: routers.inventory.router
+2026-06-07 05:29:57,623 - main - INFO - Included router: routers.products.router
+2026-06-07 05:29:57,643 - main - INFO - Included router: routers.settings.router
+2026-06-07 05:29:57,681 - main - INFO - Included router: routers.storage.router
+2026-06-07 05:29:57,692 - main - INFO - Included router: routers.user.router
+2026-06-07 05:29:57,694 - main - INFO - === Application startup initiated ===
+2026-06-07 05:29:57,694 - services.database - INFO - Ignore creating tables
+2026-06-07 05:29:57,694 - services.mock_data - INFO - Ignore initialize data
+2026-06-07 05:29:57,694 - services.auth - INFO - Ignore initialize admin
+2026-06-07 05:29:57,694 - main - INFO - === Application startup completed successfully ===
+2026-06-07 05:30:32,518 - core.config - DEBUG - Read dynamic attribute jwt_secret_key from environment variable JWT_SECRET_KEY
+2026-06-07 05:30:32,518 - core.config - DEBUG - Read dynamic attribute jwt_algorithm from environment variable JWT_ALGORITHM
+2026-06-07 05:30:32,534 - core.auth - DEBUG - Authentication token validated for user hash: 649c04ce
+2026-06-07 05:30:32,835 - core.auth - DEBUG - Authentication token validated for user hash: 649c04ce
+2026-06-07 05:30:33,141 - core.auth - DEBUG - Authentication token validated for user hash: 649c04ce
+2026-06-07 05:30:33,142 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-06-07 05:30:33,142 - core.database - WARNING - Database session maker not available, attempting lazy initialization...
+2026-06-07 05:30:33,142 - core.database - WARNING - Database not initialized, attempting lazy initialization...
+2026-06-07 05:30:33,142 - core.database - INFO - Starting database initialization...
+2026-06-07 05:30:33,142 - core.config - DEBUG - Read dynamic attribute database_url from environment variable DATABASE_URL
+2026-06-07 05:30:33,142 - core.database - INFO - Normalizing database URL for async compatibility...
+2026-06-07 05:30:33,143 - core.database - INFO - Creating async database engine...
+2026-06-07 05:30:33,143 - core.database - INFO - Using QueuePool with connection pooling for non-Lambda environment
+2026-06-07 05:30:33,181 - core.database - INFO - Database engine created successfully
+2026-06-07 05:30:33,181 - core.database - INFO - Creating async session maker...
+2026-06-07 05:30:33,181 - core.database - INFO - Async session maker created successfully
+2026-06-07 05:30:33,181 - core.database - INFO - Database connection initialized successfully
+2026-06-07 05:30:33,181 - core.database - DEBUG - [DB_OP] Starting create_tables
+2026-06-07 05:30:33,181 - core.database - INFO - 🔧 Starting table creation...
+2026-06-07 05:30:34,612 - core.database - INFO - Tables initialized successfully
+2026-06-07 05:30:34,612 - core.database - DEBUG - [DB_OP] Create tables completed in 1.4309s
+2026-06-07 05:30:34,675 - core.database - INFO - Lazy database initialization completed successfully
+2026-06-07 05:30:34,675 - core.database - DEBUG - [DB_OP] Database session created successfully in 1.5333s
+2026-06-07 05:30:35,752 - routers.inventory - ERROR - Dashboard error: (sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class 'asyncpg.exceptions.GroupingError'>: column "products.category" must appear in the GROUP BY clause or be used in an aggregate function
+[SQL: SELECT coalesce(products.category, $1::VARCHAR) AS category, count(products.id) AS count, sum(products.price * products.quantity) AS total_value 
+FROM products 
+WHERE products.user_id = $2::VARCHAR GROUP BY coalesce(products.category, $3::VARCHAR)]
+[parameters: ('Uncategorized', '957639', 'Uncategorized')]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+Traceback (most recent call last):
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 526, in _prepare_and_execute
+    prepared_stmt, attributes = await adapt_connection._prepare(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 773, in _prepare
+    prepared_stmt = await self._connection.prepare(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/asyncpg/connection.py", line 638, in prepare
+    return await self._prepare(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/asyncpg/connection.py", line 657, in _prepare
+    stmt = await self._get_statement(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/asyncpg/connection.py", line 443, in _get_statement
+    statement = await self._protocol.prepare(
+  File "asyncpg/protocol/protocol.pyx", line 165, in prepare
+asyncpg.exceptions.GroupingError: column "products.category" must appear in the GROUP BY clause or be used in an aggregate function
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 585, in execute
+    self._adapt_connection.await_(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 132, in await_only
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 196, in greenlet_spawn
+    value = await result
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 563, in _prepare_and_execute
+    self._handle_exception(error)
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 513, in _handle_exception
+    self._adapt_connection._handle_exception(error)
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 797, in _handle_exception
+    raise translated_error from error
+sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_dbapi.ProgrammingError: <class 'asyncpg.exceptions.GroupingError'>: column "products.category" must appear in the GROUP BY clause or be used in an aggregate function
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/app/backend/routers/inventory.py", line 160, in get_dashboard
+    cat_result = await db.execute(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/ext/asyncio/session.py", line 448, in execute
+    result = await greenlet_spawn(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 201, in greenlet_spawn
+    result = context.throw(*sys.exc_info())
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/orm/session.py", line 2372, in execute
+    return self._execute_internal(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/orm/session.py", line 2270, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/orm/context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1421, in execute
+    return meth(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/sql/elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1643, in _execute_clauseelement
+    ret = self._execute_context(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1848, in _execute_context
+    return self._exec_single_context(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1988, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 2365, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 585, in execute
+    self._adapt_connection.await_(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 132, in await_only
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 196, in greenlet_spawn
+    value = await result
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 563, in _prepare_and_execute
+    self._handle_exception(error)
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 513, in _handle_exception
+    self._adapt_connection._handle_exception(error)
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 797, in _handle_exception
+    raise translated_error from error
+sqlalchemy.exc.ProgrammingError: (sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class 'asyncpg.exceptions.GroupingError'>: column "products.category" must appear in the GROUP BY clause or be used in an aggregate function
+[SQL: SELECT coalesce(products.category, $1::VARCHAR) AS category, count(products.id) AS count, sum(products.price * products.quantity) AS total_value 
+FROM products 
+WHERE products.user_id = $2::VARCHAR GROUP BY coalesce(products.category, $3::VARCHAR)]
+[parameters: ('Uncategorized', '957639', 'Uncategorized')]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-06-07 05:30:35,782 - core.database - ERROR - Database session error: 500: Failed to load dashboard: (sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class 'asyncpg.exceptions.GroupingError'>: column "products.category" must appear in the GROUP BY clause or be used in an aggregate function
+[SQL: SELECT coalesce(products.category, $1::VARCHAR) AS category, count(products.id) AS count, sum(products.price * products.quantity) AS total_value 
+FROM products 
+WHERE products.user_id = $2::VARCHAR GROUP BY coalesce(products.category, $3::VARCHAR)]
+[parameters: ('Uncategorized', '957639', 'Uncategorized')]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+Traceback (most recent call last):
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 526, in _prepare_and_execute
+    prepared_stmt, attributes = await adapt_connection._prepare(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 773, in _prepare
+    prepared_stmt = await self._connection.prepare(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/asyncpg/connection.py", line 638, in prepare
+    return await self._prepare(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/asyncpg/connection.py", line 657, in _prepare
+    stmt = await self._get_statement(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/asyncpg/connection.py", line 443, in _get_statement
+    statement = await self._protocol.prepare(
+  File "asyncpg/protocol/protocol.pyx", line 165, in prepare
+asyncpg.exceptions.GroupingError: column "products.category" must appear in the GROUP BY clause or be used in an aggregate function
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 585, in execute
+    self._adapt_connection.await_(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 132, in await_only
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 196, in greenlet_spawn
+    value = await result
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 563, in _prepare_and_execute
+    self._handle_exception(error)
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 513, in _handle_exception
+    self._adapt_connection._handle_exception(error)
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 797, in _handle_exception
+    raise translated_error from error
+sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_dbapi.ProgrammingError: <class 'asyncpg.exceptions.GroupingError'>: column "products.category" must appear in the GROUP BY clause or be used in an aggregate function
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/app/backend/routers/inventory.py", line 160, in get_dashboard
+    cat_result = await db.execute(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/ext/asyncio/session.py", line 448, in execute
+    result = await greenlet_spawn(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 201, in greenlet_spawn
+    result = context.throw(*sys.exc_info())
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/orm/session.py", line 2372, in execute
+    return self._execute_internal(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/orm/session.py", line 2270, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/orm/context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1421, in execute
+    return meth(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/sql/elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1643, in _execute_clauseelement
+    ret = self._execute_context(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1848, in _execute_context
+    return self._exec_single_context(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1988, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 2365, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 585, in execute
+    self._adapt_connection.await_(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 132, in await_only
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 196, in greenlet_spawn
+    value = await result
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 563, in _prepare_and_execute
+    self._handle_exception(error)
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 513, in _handle_exception
+    self._adapt_connection._handle_exception(error)
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 797, in _handle_exception
+    raise translated_error from error
+sqlalchemy.exc.ProgrammingError: (sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class 'asyncpg.exceptions.GroupingError'>: column "products.category" must appear in the GROUP BY clause or be used in an aggregate function
+[SQL: SELECT coalesce(products.category, $1::VARCHAR) AS category, count(products.id) AS count, sum(products.price * products.quantity) AS total_value 
+FROM products 
+WHERE products.user_id = $2::VARCHAR GROUP BY coalesce(products.category, $3::VARCHAR)]
+[parameters: ('Uncategorized', '957639', 'Uncategorized')]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/app/backend/core/database.py", line 553, in get_db
+    yield session
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/fastapi/routing.py", line 120, in app
+    response = await f(request)
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/fastapi/routing.py", line 674, in app
+    raw_response = await run_endpoint_function(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/fastapi/routing.py", line 328, in run_endpoint_function
+    return await dependant.call(**values)
+  File "/workspace/app/backend/routers/inventory.py", line 206, in get_dashboard
+    raise HTTPException(status_code=500, detail=f"Failed to load dashboard: {str(e)}")
+fastapi.exceptions.HTTPException: 500: Failed to load dashboard: (sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class 'asyncpg.exceptions.GroupingError'>: column "products.category" must appear in the GROUP BY clause or be used in an aggregate function
+[SQL: SELECT coalesce(products.category, $1::VARCHAR) AS category, count(products.id) AS count, sum(products.price * products.quantity) AS total_value 
+FROM products 
+WHERE products.user_id = $2::VARCHAR GROUP BY coalesce(products.category, $3::VARCHAR)]
+[parameters: ('Uncategorized', '957639', 'Uncategorized')]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-06-07 05:30:35,786 - core.database - DEBUG - [DB_OP] Database session cleanup after 2.6442s
+2026-06-07 05:30:35,855 - core.database - ERROR - Failed to create database session: 500: Failed to load dashboard: (sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class 'asyncpg.exceptions.GroupingError'>: column "products.category" must appear in the GROUP BY clause or be used in an aggregate function
+[SQL: SELECT coalesce(products.category, $1::VARCHAR) AS category, count(products.id) AS count, sum(products.price * products.quantity) AS total_value 
+FROM products 
+WHERE products.user_id = $2::VARCHAR GROUP BY coalesce(products.category, $3::VARCHAR)]
+[parameters: ('Uncategorized', '957639', 'Uncategorized')]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+Traceback (most recent call last):
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 526, in _prepare_and_execute
+    prepared_stmt, attributes = await adapt_connection._prepare(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 773, in _prepare
+    prepared_stmt = await self._connection.prepare(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/asyncpg/connection.py", line 638, in prepare
+    return await self._prepare(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/asyncpg/connection.py", line 657, in _prepare
+    stmt = await self._get_statement(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/asyncpg/connection.py", line 443, in _get_statement
+    statement = await self._protocol.prepare(
+  File "asyncpg/protocol/protocol.pyx", line 165, in prepare
+asyncpg.exceptions.GroupingError: column "products.category" must appear in the GROUP BY clause or be used in an aggregate function
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 585, in execute
+    self._adapt_connection.await_(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 132, in await_only
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 196, in greenlet_spawn
+    value = await result
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 563, in _prepare_and_execute
+    self._handle_exception(error)
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 513, in _handle_exception
+    self._adapt_connection._handle_exception(error)
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 797, in _handle_exception
+    raise translated_error from error
+sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_dbapi.ProgrammingError: <class 'asyncpg.exceptions.GroupingError'>: column "products.category" must appear in the GROUP BY clause or be used in an aggregate function
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/app/backend/routers/inventory.py", line 160, in get_dashboard
+    cat_result = await db.execute(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/ext/asyncio/session.py", line 448, in execute
+    result = await greenlet_spawn(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 201, in greenlet_spawn
+    result = context.throw(*sys.exc_info())
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/orm/session.py", line 2372, in execute
+    return self._execute_internal(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/orm/session.py", line 2270, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/orm/context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1421, in execute
+    return meth(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/sql/elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1643, in _execute_clauseelement
+    ret = self._execute_context(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1848, in _execute_context
+    return self._exec_single_context(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1988, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 2365, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 585, in execute
+    self._adapt_connection.await_(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 132, in await_only
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 196, in greenlet_spawn
+    value = await result
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 563, in _prepare_and_execute
+    self._handle_exception(error)
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 513, in _handle_exception
+    self._adapt_connection._handle_exception(error)
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 797, in _handle_exception
+    raise translated_error from error
+sqlalchemy.exc.ProgrammingError: (sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class 'asyncpg.exceptions.GroupingError'>: column "products.category" must appear in the GROUP BY clause or be used in an aggregate function
+[SQL: SELECT coalesce(products.category, $1::VARCHAR) AS category, count(products.id) AS count, sum(products.price * products.quantity) AS total_value 
+FROM products 
+WHERE products.user_id = $2::VARCHAR GROUP BY coalesce(products.category, $3::VARCHAR)]
+[parameters: ('Uncategorized', '957639', 'Uncategorized')]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/app/backend/core/database.py", line 553, in get_db
+    yield session
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/fastapi/routing.py", line 120, in app
+    response = await f(request)
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/fastapi/routing.py", line 674, in app
+    raw_response = await run_endpoint_function(
+  File "/data/chats/7590d7e6785647959bdc6f344838b621/.cache/python/lib/python3.10/site-packages/fastapi/routing.py", line 328, in run_endpoint_function
+    return await dependant.call(**values)
+  File "/workspace/app/backend/routers/inventory.py", line 206, in get_dashboard
+    raise HTTPException(status_code=500, detail=f"Failed to load dashboard: {str(e)}")
+fastapi.exceptions.HTTPException: 500: Failed to load dashboard: (sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class 'asyncpg.exceptions.GroupingError'>: column "products.category" must appear in the GROUP BY clause or be used in an aggregate function
+[SQL: SELECT coalesce(products.category, $1::VARCHAR) AS category, count(products.id) AS count, sum(products.price * products.quantity) AS total_value 
+FROM products 
+WHERE products.user_id = $2::VARCHAR GROUP BY coalesce(products.category, $3::VARCHAR)]
+[parameters: ('Uncategorized', '957639', 'Uncategorized')]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-06-07 05:30:38,054 - core.auth - DEBUG - Authentication token validated for user hash: 649c04ce
+2026-06-07 05:30:38,054 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-06-07 05:30:38,055 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0002s
+2026-06-07 05:30:38,561 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.5065s
+2026-06-07 05:30:40,926 - services.database - DEBUG - [DB_OP] Starting database close
+2026-06-07 05:30:40,992 - core.database - INFO - Database connection closed and engine disposed
+2026-06-07 05:30:40,993 - services.database - INFO - Database connections closed
+2026-06-07 05:30:40,993 - services.database - DEBUG - [DB_OP] Database close completed in 0.0664s

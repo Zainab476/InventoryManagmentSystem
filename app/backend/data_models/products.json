@@ -1,0 +1,54 @@
+{
+    "title": "products",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "User ID of the product owner"
+        },
+        "name": {
+            "type": "string",
+            "description": "Product name"
+        },
+        "description": {
+            "type": "string",
+            "description": "Product description"
+        },
+        "sku": {
+            "type": "string",
+            "description": "Stock Keeping Unit - unique identifier"
+        },
+        "category": {
+            "type": "string",
+            "description": "Product category"
+        },
+        "price": {
+            "type": "number",
+            "description": "Product price"
+        },
+        "quantity": {
+            "type": "integer",
+            "description": "Stock quantity"
+        },
+        "min_stock_level": {
+            "type": "integer",
+            "description": "Minimum stock level for alerts"
+        },
+        "status": {
+            "type": "string",
+            "description": "Product status: active, inactive, discontinued"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "name",
+        "sku",
+        "price",
+        "quantity"
+    ]
+}

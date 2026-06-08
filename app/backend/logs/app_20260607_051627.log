@@ -1,0 +1,147 @@
+2026-06-07 05:16:27,906 - main - INFO - === Logging system initialized ===
+2026-06-07 05:16:27,906 - main - INFO - Log file: logs/app_20260607_051627.log
+2026-06-07 05:16:27,906 - main - INFO - Log level: INFO
+2026-06-07 05:16:27,906 - main - INFO - Timestamp: 20260607_051627
+2026-06-07 05:16:28,001 - main - INFO - Included router: routers.activity_logs.router
+2026-06-07 05:16:28,808 - main - INFO - Included router: routers.aihub.router
+2026-06-07 05:16:28,820 - main - INFO - Included router: routers.auth.router
+2026-06-07 05:16:28,821 - main - INFO - Included router: routers.health.router
+2026-06-07 05:16:28,855 - main - INFO - Included router: routers.inventory.router
+2026-06-07 05:16:28,902 - main - INFO - Included router: routers.products.router
+2026-06-07 05:16:28,925 - main - INFO - Included router: routers.settings.router
+2026-06-07 05:16:28,962 - main - INFO - Included router: routers.storage.router
+2026-06-07 05:16:28,972 - main - INFO - Included router: routers.user.router
+2026-06-07 05:16:30,541 - watchfiles.main - DEBUG - 1 change detected: {(<Change.added: 1>, '/workspace/app/backend/logs/app_20260607_051630.log')}
+2026-06-07 05:16:30,892 - watchfiles.main - DEBUG - 2 changes detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051630.log'), (<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:31,243 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:31,594 - watchfiles.main - DEBUG - 2 changes detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051630.log'), (<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:31,945 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:32,296 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:32,647 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:32,998 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:33,349 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:33,700 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:34,051 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:34,402 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:34,753 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:35,104 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:35,455 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:35,806 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:36,157 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:36,508 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:36,858 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:37,209 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:37,560 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:37,911 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:38,262 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:38,613 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:38,964 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:39,315 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:39,666 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:40,017 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:40,368 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:40,719 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:41,070 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:41,421 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:41,772 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:42,122 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:42,473 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:42,825 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:43,176 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:43,527 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:43,877 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:44,228 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:44,579 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:44,930 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:45,281 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:45,632 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:45,983 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:46,334 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:46,685 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:47,036 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:47,387 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:47,737 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:48,088 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:48,439 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:48,790 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:49,141 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:49,492 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:49,843 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:50,194 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:50,545 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:50,896 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:51,247 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:51,598 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:51,949 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:52,299 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:52,650 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:53,001 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:53,352 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:53,703 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:54,054 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:54,405 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:54,756 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:55,107 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:55,458 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:55,809 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:56,160 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:56,511 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:56,862 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:57,213 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:57,564 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:57,915 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:58,265 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:58,616 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:58,967 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:59,318 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:16:59,668 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:00,020 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:00,370 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:00,721 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:01,073 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:01,424 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:01,775 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:02,125 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:02,476 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:02,827 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:03,178 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:03,529 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:03,880 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:04,231 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:04,581 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:04,932 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:05,284 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:05,635 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:05,986 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:06,338 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:06,689 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:07,040 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:07,391 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:07,742 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:08,093 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:08,444 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:08,795 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:09,146 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:09,497 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:09,848 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:10,199 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:10,550 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:10,901 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:11,252 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:11,603 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:11,954 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:12,304 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:12,655 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:13,006 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:13,357 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:13,709 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:14,060 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:14,411 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:14,761 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:15,112 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:15,464 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:15,814 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:16,166 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:16,517 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:16,867 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
+2026-06-07 05:17:17,218 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260607_051627.log')}
